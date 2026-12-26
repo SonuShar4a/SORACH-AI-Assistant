@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: #E2E8F0;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  body {
+    background-color: #F8F9FC;
+    color: #0F172A;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Markdown styling in assistant responses */
+.markdown-content {
+  color: #1E293B;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.markdown-content p {
+  margin-bottom: 0.85em;
+}
+
+.markdown-content p:last-child {
+  margin-bottom: 0;
+}
+
+.markdown-content h1, 
+.markdown-content h2, 
+.markdown-content h3, 
+.markdown-content h4 {
+  font-weight: 600;
+  color: #0F172A;
+  margin-top: 1.25em;
+  margin-bottom: 0.5em;
+}
+
+.markdown-content h1 { font-size: 1.35rem; }
+.markdown-content h2 { font-size: 1.2rem; }
+.markdown-content h3 { font-size: 1.05rem; }
+
+.markdown-content ul {
+  list-style-type: disc;
+  padding-left: 1.4em;
+  margin-bottom: 0.85em;
+}
+
+.markdown-content ol {
+  list-style-type: decimal;
+  padding-left: 1.4em;
+  margin-bottom: 0.85em;
+}
+
+.markdown-content li {
+  margin-bottom: 0.35em;
+}
+
+.markdown-content strong {
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.markdown-content blockquote {
+  border-left: 3px solid #635BFF;
+  padding-left: 1rem;
+  color: #475569;
+  font-style: italic;
+  margin: 0.85em 0;
+}
+
+.markdown-content code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85em;
+  background-color: #F1F5F9;
+  color: #4334C8;
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+}
+
+.markdown-content pre {
+  background-color: #0F172A;
+  color: #E2E8F0;
+  padding: 0.9rem 1.1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 0.85em 0;
+}
+
+.markdown-content pre code {
+  background-color: transparent;
+  color: inherit;
+  padding: 0;
+  font-size: 0.85em;
+}
+
+.markdown-content hr {
+  border-top: 1px solid #E2E8F0;
+  margin: 1.25em 0;
+}
+
+.markdown-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.85em 0;
+  font-size: 0.9em;
+}
+
+.markdown-content th,
+.markdown-content td {
+  border: 1px solid #E2E8F0;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.markdown-content th {
+  background-color: #F8FAFC;
+  font-weight: 600;
+}

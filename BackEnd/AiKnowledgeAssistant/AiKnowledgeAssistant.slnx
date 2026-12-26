@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AiKnowledgeAssistant.Tests/AiKnowledgeAssistant.Tests.csproj" />
+  <Project Path="AiKnowledgeAssistant/AiKnowledgeAssistant.csproj" />
+</Solution>

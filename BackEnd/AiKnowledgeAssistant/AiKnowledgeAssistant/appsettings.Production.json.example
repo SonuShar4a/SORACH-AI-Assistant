@@ -1,0 +1,41 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=YOUR_SQL_SERVER;Database=AIChatbot;User Id=YOUR_USER;Password=YOUR_STRONG_PASSWORD;TrustServerCertificate=False;MultipleActiveResultSets=True;Encrypt=True"
+  },
+  "LLM": {
+    "Provider": "Ollama"
+  },
+  "Ollama": {
+    "BaseUrl": "http://localhost:11434",
+    "Model": "qwen2.5:3b",
+    "Temperature": 0.0,
+    "TimeoutSeconds": 120
+  },
+  "Jwt": {
+    "Key": "REPLACE_WITH_MINIMUM_32_CHAR_CRYPTO_SECURE_KEY_OR_SET_JWT__KEY_ENV_VAR",
+    "Issuer": "AiKnowledgeAssistant",
+    "Audience": "AiKnowledgeAssistant",
+    "ExpiryMinutes": "480"
+  },
+  "Cors": {
+    "AllowedOrigins": [
+      "https://yourdomain.com"
+    ]
+  },
+  "Database": {
+    "AutoMigrate": false
+  },
+  "Swagger": {
+    "Enabled": false
+  },
+  "Serilog": {
+    "MinimumLevel": {
+      "Default": "Information",
+      "Override": {
+        "Microsoft.AspNetCore": "Warning",
+        "Microsoft.EntityFrameworkCore": "Warning"
+      }
+    }
+  },
+  "AllowedHosts": "*"
+}
